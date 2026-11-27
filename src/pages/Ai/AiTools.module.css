@@ -1,0 +1,199 @@
+/* ---------- PC tool tabs ---------- */
+.tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+}
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tabActive,
+.tabActive:hover {
+  background: var(--color-ink-900);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ---------- Mobile header + segmented tabs ---------- */
+.mTop {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.mHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 8px 0 20px;
+  background: var(--color-surface);
+}
+.mBrand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.mBrand .mark {
+  border-radius: var(--radius-sm);
+}
+.mBrandText {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.mActions {
+  display: flex;
+}
+.segmentWrap {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 16px 12px;
+}
+.segment {
+  display: flex;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+}
+.segItem {
+  flex: 1 1 0;
+  min-height: 38px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--color-text-muted);
+}
+.segItemActive,
+.segItemActive:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(17, 24, 39, 0.12);
+}
+
+/* ---------- AI mark ---------- */
+.mark {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.markLg {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+}
+
+/* ---------- Source link ---------- */
+.source {
+  flex: 1 1 240px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  text-decoration: none;
+  min-width: 0;
+}
+.sourceOn {
+  border-color: var(--color-primary-border);
+}
+.sourceImg {
+  width: 44px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+.sourceImgLg {
+  width: 48px;
+  height: 54px;
+}
+.sourceBody {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.sourceTop {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.sourceCite {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+}
+.sourceTag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-primary-strong);
+}
+.sourceMeta {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.sourceTitle {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+
+/* ---------- Panel heading ---------- */
+.panelHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.panelTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.panelHeading {
+  font-size: 20px;
+  font-weight: 700;
+}
+.panelHeadingSm {
+  font-size: 18px;
+}
+
+/* ---------- Mobile action bar ---------- */
+.actionBar {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px 20px;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}

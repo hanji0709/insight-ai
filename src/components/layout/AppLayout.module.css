@@ -1,0 +1,216 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+/* ---------- PC header ---------- */
+/* Fixed and portalled outside ScrollSmoother; .headerSpacer reserves its height in the flow. */
+.header {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid var(--color-border);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  backdrop-filter: saturate(1.4) blur(8px);
+  transition: transform 0.35s ease;
+}
+.headerHidden {
+  transform: translateY(-100%);
+}
+.headerSpacer {
+  height: var(--pc-header-h, 73px);
+}
+.headerInner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-height: 72px;
+  flex-wrap: wrap;
+}
+.logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.logoMark {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logoText {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+.nav {
+  display: flex;
+  gap: 4px;
+  flex: 1 1 480px;
+  overflow-x: auto;
+}
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--color-text-muted);
+}
+.navLinkActive {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+  font-weight: 600;
+}
+.navDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  margin-right: 8px;
+}
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  width: 240px;
+  padding: 0 12px 0 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+.search input {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--color-text);
+  outline: none;
+  width: 100%;
+  min-width: 0;
+}
+.kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--color-ink-900);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.avatar:hover {
+  color: #fff;
+}
+
+/* ---------- Mobile header ---------- */
+.mHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 8px 0 20px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.mHeader .logoText {
+  font-size: 18px;
+}
+.mActions {
+  display: flex;
+}
+
+/* ---------- Main ---------- */
+.main {
+  flex: 1 1 auto;
+  width: 100%;
+}
+
+/* ---------- Mobile bottom nav ---------- */
+.bottomNav {
+  display: flex;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 4px 4px 10px;
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+}
+.tab {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 64px;
+  text-decoration: none;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+.tabIcon {
+  width: 44px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tabActive {
+  color: var(--color-primary-strong);
+  font-weight: 600;
+}
+.tabActive .tabIcon {
+  background: var(--color-primary-soft);
+}
+.tabAi {
+  color: var(--color-primary-strong);
+  font-weight: 600;
+}
+.tabAi .tabIcon {
+  background: var(--color-primary);
+}
+
+/* ---------- Page container helpers ---------- */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}

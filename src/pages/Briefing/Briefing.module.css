@@ -1,0 +1,455 @@
+.page {
+  padding-top: 44px;
+  padding-bottom: 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Page header */
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.headText {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.headText h1 {
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.headNav {
+  display: flex;
+  gap: 8px;
+}
+.navBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+.navBtn:disabled {
+  border-color: var(--color-border);
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Audio player */
+.player {
+  background: var(--color-dark);
+  border-radius: var(--radius-2xl);
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.playerRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.pauseBtn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  box-shadow: 0 0 0 8px rgba(36, 87, 245, 0.2);
+}
+.track {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 40px;
+}
+.wave span {
+  flex: 1 1 0;
+  border-radius: 2px;
+  background: var(--color-dark-line-strong);
+}
+.wave .wavePlayed {
+  background: var(--color-primary);
+}
+.times {
+  display: flex;
+  justify-content: space-between;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.ctrlBtn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+.speedBtn {
+  min-width: 52px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--color-dark-line);
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  cursor: pointer;
+}
+.jumps {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+.jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-dark-line);
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  white-space: nowrap;
+  background: transparent;
+}
+.jump:hover {
+  color: #fff;
+}
+.jumpActive {
+  background: rgba(36, 87, 245, 0.25);
+}
+.jumpNo {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-primary-on-dark);
+}
+
+/* Two-column body */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  align-items: flex-start;
+}
+.main {
+  flex: 999 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.side {
+  flex: 1 1 300px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Issue card */
+.issue {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  scroll-margin-top: 96px;
+}
+.issueTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.issueTags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.issueNo {
+  font-family: var(--font-mono);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-primary);
+}
+.issueTitle {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+.issueBody {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #2b3443;
+}
+.impact {
+  background: var(--color-primary-soft);
+  border-radius: 14px;
+  padding: 20px 22px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.impactIcon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.impactText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.impactLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary-strong);
+}
+.impactText p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+.issueActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Aside: today's pick */
+.pick {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pickThumb {
+  max-width: 220px;
+}
+.pickTitle {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.muted {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* Aside: archive */
+.page .archive {
+  padding: 20px;
+}
+.archiveStack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.archiveHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.archiveHead h2 {
+  font-size: 17px;
+  font-weight: 700;
+}
+.archiveList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.archiveItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 56px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+}
+.archiveItemActive {
+  background: var(--color-primary-soft);
+}
+.archiveDate {
+  width: 44px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+}
+.archiveDay {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+.archiveWeek {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+.archiveTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+.archiveItemActive .archiveDay,
+.archiveItemActive .archiveTitle {
+  color: var(--color-primary-strong);
+}
+.archiveItemActive .archiveTitle {
+  font-weight: 600;
+}
+.archiveAll {
+  font-size: 14px;
+  color: var(--color-primary-strong);
+  font-weight: 600;
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Mobile-only pieces */
+.mSection {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+}
+.mCard {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: var(--color-surface);
+  border-radius: 18px;
+  padding: 10px;
+  box-shadow: var(--shadow-card);
+}
+.mCardThumb {
+  flex: 0 0 92px;
+}
+.mCardBody {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 6px;
+}
+.mCardTitle {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 24px var(--mobile-gutter) 40px;
+    gap: 18px;
+  }
+  .head {
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+  .headText {
+    gap: 8px;
+  }
+  .headText h1 {
+    font-size: 28px;
+  }
+  .tags {
+    flex-wrap: nowrap;
+  }
+  .player {
+    border-radius: var(--radius-xl);
+    padding: 20px;
+  }
+  .playerRow {
+    gap: 12px;
+  }
+  .pauseBtn {
+    width: 52px;
+    height: 52px;
+  }
+  .issue {
+    padding: 22px 20px;
+    scroll-margin-top: 72px;
+  }
+  .issueNo {
+    font-size: 30px;
+  }
+  .issueTitle {
+    font-size: 19px;
+  }
+  .issueBody {
+    font-size: 15px;
+  }
+  .impact {
+    padding: 16px;
+  }
+  .impactText p {
+    font-size: 14px;
+  }
+}

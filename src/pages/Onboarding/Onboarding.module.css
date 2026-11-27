@@ -1,0 +1,230 @@
+/* ---------- PC ---------- */
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 24px 80px;
+  gap: 40px;
+  background: var(--color-bg);
+}
+.brand {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.brandMark {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brandText {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+.card {
+  width: 100%;
+  max-width: 720px;
+  background: var(--color-surface);
+  border-radius: 28px;
+  box-shadow: var(--shadow-card);
+  padding: clamp(24px, 4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ---------- Step header ---------- */
+.stepHead {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.stepRow {
+  display: flex;
+  justify-content: space-between;
+}
+.skip {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+button.skip {
+  border: none;
+  background: none;
+  padding: 0;
+  font-family: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+button.skip:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* ---------- Profile fields (match Settings fields) ---------- */
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.fieldLabel {
+  font-size: 14px;
+  font-weight: 600;
+}
+.select {
+  position: relative;
+  display: block;
+}
+.select select,
+.input {
+  appearance: none;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 40px 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--color-text);
+}
+.input {
+  padding-right: 14px;
+}
+.selectChevron {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  transform: rotate(90deg);
+  pointer-events: none;
+  display: flex;
+}
+.steps {
+  display: flex;
+  gap: 6px;
+}
+.step {
+  flex: 1 1 0;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-border);
+}
+.stepDone {
+  background: var(--color-primary);
+}
+
+/* ---------- Intro ---------- */
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.intro h1 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+}
+.intro p {
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Topic groups ---------- */
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 0;
+  border-top: 1px solid var(--color-border);
+}
+.groupTitle {
+  font-size: 15px;
+  font-weight: 700;
+}
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.topic {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.topicOn {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+  font-weight: 600;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.count {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+.count strong {
+  color: var(--color-primary-strong);
+}
+.footerActions {
+  display: flex;
+  gap: 8px;
+}
+.mFooter {
+  position: sticky;
+  bottom: 0;
+  background: var(--color-surface);
+  padding: 12px 0 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+/* ---------- Mobile ---------- */
+.mPage {
+  min-height: 100vh;
+  background: var(--color-surface);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .intro h1 {
+    font-size: 24px;
+  }
+  .group {
+    padding: 16px 0;
+  }
+}

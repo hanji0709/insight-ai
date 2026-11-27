@@ -1,0 +1,351 @@
+/* ---------- PC layout ---------- */
+.page {
+  padding-top: 20px;
+  padding-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1 1 220px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.recent {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.recentList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.recentItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+}
+.recentItemActive {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+.recentTitle {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+.recentItemActive .recentTitle {
+  font-weight: 600;
+}
+.recentDate {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+/* Chat column */
+.chat {
+  flex: 999 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.thread {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.userMsg {
+  align-self: flex-end;
+  max-width: 80%;
+  background: var(--color-ink-900);
+  color: #fff;
+  padding: 14px 18px;
+  border-radius: 18px 18px 4px 18px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.answer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--color-primary-soft);
+  border-radius: 22px;
+  padding: 28px;
+}
+.answerHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.answerBrand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-primary-strong);
+}
+.answerLead {
+  font-size: 17px;
+  line-height: 1.75;
+}
+.answerLead strong {
+  color: var(--color-primary-strong);
+}
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.steps li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--color-surface);
+}
+.stepNo {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #fff;
+}
+.stepBody {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stepBody strong {
+  font-size: 16px;
+  font-weight: 700;
+}
+.stepBody sup {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-primary);
+}
+.stepBody > span {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #2b3443;
+}
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.followUps {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  overflow-x: auto;
+}
+.followBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Composer */
+.composer {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  background: var(--color-surface);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border);
+  padding: 12px 12px 12px 18px;
+}
+.composer textarea {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: transparent;
+}
+.sendBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  border: none;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.note {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Source preview */
+.preview {
+  flex: 1 1 300px;
+  min-width: 0;
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.previewHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.previewItem {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.previewItem img {
+  width: 84px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+.previewInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.previewTitle {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.previewAuthor {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.quote {
+  margin: 0;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--color-bg);
+  font-size: 14px;
+  line-height: 1.7;
+  color: #2b3443;
+}
+.quoteRef {
+  display: block;
+  margin-top: 8px;
+}
+
+/* ---------- Mobile ---------- */
+.mPage {
+  display: flex;
+  flex-direction: column;
+}
+.mMain {
+  padding: 24px var(--mobile-gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.mComposerBar {
+  /* Sits just above the app's sticky bottom tab bar (~79px tall). */
+  position: sticky;
+  bottom: 79px;
+  z-index: 9;
+  padding: 10px 16px;
+  background: var(--color-bg);
+}
+.mComposer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  padding: 6px 6px 6px 16px;
+}
+.mComposer input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: var(--color-text);
+  background: transparent;
+}
+
+@media (max-width: 768px) {
+  .userMsg {
+    font-size: 15px;
+  }
+  .answer {
+    padding: 18px;
+  }
+  .answerLead {
+    font-size: 16px;
+  }
+  .stepBody strong {
+    font-size: 15px;
+  }
+  .stepBody > span {
+    font-size: 14px;
+  }
+  .followUps {
+    flex-wrap: nowrap;
+  }
+}

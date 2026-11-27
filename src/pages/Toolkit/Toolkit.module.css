@@ -1,0 +1,370 @@
+/* ---------- PC layout ---------- */
+.page {
+  padding-top: 20px;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* Input form */
+.form {
+  flex: 1 1 380px;
+  min-width: 0;
+  background: var(--color-surface);
+  border-radius: var(--radius-2xl);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.titleBlock h1 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.textarea {
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  font-size: 15px;
+  line-height: 1.65;
+  resize: none;
+  color: var(--color-text);
+}
+.selects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.selectWrap {
+  position: relative;
+  display: block;
+}
+.select {
+  appearance: none;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 40px 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  font-size: 15px;
+  color: var(--color-text);
+}
+.selectIcon {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  transform: rotate(90deg);
+  pointer-events: none;
+  display: flex;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.frameworks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.fw {
+  flex: 1 1 160px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+.fwActive {
+  border: 2px solid var(--color-primary);
+  background: var(--color-primary-soft);
+}
+.fwHead {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.fwName {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.fwActive .fwName {
+  color: var(--color-primary-strong);
+}
+.fwDesc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.memos {
+  display: flex;
+  flex-direction: column;
+}
+.memosTitle {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.memoList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.memoList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--color-border);
+}
+.memoText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.memoTitle {
+  font-size: 14px;
+  font-weight: 600;
+}
+.memoDate {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+/* Result */
+.result {
+  flex: 999 1 560px;
+  min-width: 0;
+  background: var(--color-surface);
+  border-radius: var(--radius-2xl);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.swot {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  min-height: 150px;
+}
+.cellSoft {
+  background: var(--color-primary-soft);
+}
+.cellDark {
+  background: var(--color-dark);
+}
+.cellHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cellLetter {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+.cellDark .cellLetter {
+  color: var(--color-primary-on-dark);
+}
+.cellName {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.cellDark .cellName {
+  color: #fff;
+}
+.cellText {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2b3443;
+  outline: none;
+}
+.cellDark .cellText {
+  color: var(--color-text-on-dark-muted);
+}
+
+.opinion {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.opinion p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.opinionLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary-strong);
+}
+
+.refs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.refsTitle {
+  font-size: 14px;
+  font-weight: 700;
+}
+.refList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  border-top: 1px solid var(--color-border);
+  padding-top: 18px;
+}
+
+/* ---------- Mobile ---------- */
+.mPage {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.mMain {
+  flex: 1 1 auto;
+  padding: 24px var(--mobile-gutter) 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.progress {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 6px;
+}
+.progressStep {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.progressBar {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-primary);
+}
+.progressLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+.progressLabelCurrent {
+  color: var(--color-primary-strong);
+}
+.issueCard {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.issueCard p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.issueLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+.mOpinion {
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.mOpinion p {
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+  .cell {
+    padding: 14px;
+    min-height: 120px;
+  }
+  .cellLetter {
+    font-size: 18px;
+  }
+  .cellText {
+    font-size: 13px;
+  }
+  .refs {
+    gap: 8px;
+  }
+  .refList {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .refList > * {
+    flex: 0 0 auto;
+  }
+}

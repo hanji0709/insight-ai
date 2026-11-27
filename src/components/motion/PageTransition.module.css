@@ -1,0 +1,16 @@
+/* Thin brand-coloured wipe that crosses the viewport between routes. */
+.curtain {
+  position: fixed;
+  inset: 0;
+  /* Below the fixed PC header (z 40) so the nav stays visible during transitions. */
+  z-index: 30;
+  pointer-events: none;
+  background: var(--color-bg);
+  transform: scaleY(0);
+}
+/* Mobile keeps its header/tab bar visible; the page itself still fades. */
+@media (max-width: 768px) {
+  .curtain {
+    display: none;
+  }
+}

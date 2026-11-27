@@ -1,0 +1,329 @@
+/* ---------- Button ---------- */
+.btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  border: 1px solid transparent;
+  padding: 0 20px;
+  min-height: 48px;
+}
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.btn[aria-busy='true'] {
+  cursor: progress;
+  opacity: 0.75;
+}
+.btn-md {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+.btn-sm {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+.btn-block {
+  width: 100%;
+}
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+.btn-primary:hover {
+  color: #fff;
+}
+.btn-secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border-strong);
+}
+.btn-soft {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+  border-color: var(--color-primary-soft);
+}
+.btn-dark {
+  background: var(--color-ink-900);
+  color: #fff;
+  border-color: var(--color-ink-900);
+}
+.btn-dark:hover {
+  color: #fff;
+}
+.btn-ghostDark {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  border-color: var(--color-dark-line-strong);
+}
+.btn-ghostDark:hover {
+  color: #fff;
+}
+
+/* ---------- Chip / tag ---------- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.chip-outline {
+  border-color: var(--color-border-strong);
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+}
+.chip-soft {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+}
+.chip-glass {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-text);
+}
+.chip-dark {
+  background: var(--color-ink-900);
+  color: #fff;
+}
+
+/* Suggestion chip (button) */
+.suggest {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ---------- Eyebrow (mono label) ---------- */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+.eyebrow-strong {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-primary-strong);
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+}
+
+/* ---------- Section header ---------- */
+.sectionHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+.sectionTitles {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 20px;
+  }
+}
+.sectionDesc {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+.moreLink {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+}
+
+/* ---------- Progress ---------- */
+.progressTrack {
+  flex: 1 1 auto;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-border);
+}
+.progressFill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--color-primary);
+}
+.segments {
+  display: grid;
+  gap: 4px;
+}
+.segment {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-border);
+}
+.segment-done {
+  background: var(--color-primary);
+}
+.segment-current {
+  background: var(--color-primary-soft);
+}
+
+/* ---------- Thumbnail / content card ---------- */
+.thumb {
+  position: relative;
+  aspect-ratio: 372 / 422;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-dark);
+}
+.thumb img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.thumbTL {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+.thumbTR {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+.thumbDuration {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: #fff;
+  background: rgba(11, 18, 32, 0.72);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.thumbDurationRaised {
+  bottom: 24px;
+}
+.thumbProgress {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.35);
+}
+.thumbProgress > div {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-primary);
+}
+
+.contentCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.contentMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 4px;
+}
+.contentTitle {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+.contentSub {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Waveform ---------- */
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 30px;
+}
+.wave span {
+  flex: 1 1 0;
+  border-radius: 2px;
+  background: var(--color-dark-line-strong);
+}
+.wave .wavePlayed {
+  background: var(--color-primary);
+}
+
+/* ---------- Icon button ---------- */
+.iconBtn {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  color: var(--color-text);
+}
+.dot {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 2px solid #fff;
+}
